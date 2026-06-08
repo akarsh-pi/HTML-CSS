@@ -3,37 +3,65 @@
     background-color: red;
     color: white;
     border: none;
-    height: 35px;
-    width: 105px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
     border-radius: 2px;
     cursor: pointer;
     margin-right: 10px;
+    transition: opacity 0.1s;
+  }
+  .subscribe-button:hover{
+    opacity: 0.8;
+
+  }
+  .subscribe-button:active{
+    opacity: 0.5;
   }
 </style>
 <style>
   .join-button {
     background-color: white;
     color: rgb(10, 79, 198);
-    height: 35px;
-    width: 60px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 2px;
     border-color: rgb(9, 58, 182);
     border-width: 1px;
     border-radius: 20px;
     cursor: pointer;
     margin-right: 10px;
+    transition: background-color 0.1s, color 0.1s;
+  }
+  .join-button:hover{
+    background-color:rgb(10, 79, 198) ;
+    color: white;
+  }
+  .join-button:active{
+    opacity: 0.6;
   }
 </style>
 <style>
   .tweet-button {
-    background-color: rgb(58, 160, 238);
+    background-color: rgb(62, 159, 232);
     color: white;
     font-weight: bold;
-    height: 35px;
-    width: 70px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 2px;
     border: none;
     border-radius: 20px;
     cursor: pointer;
     margin-right: 10px;
+    transition: box-shadow 0.15s;
+  }
+  .tweet-button:hover{
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.2);
   }
 </style>
 <button class= "subscribe-button">
