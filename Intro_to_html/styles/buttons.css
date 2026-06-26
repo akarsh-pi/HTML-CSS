@@ -1,5 +1,5 @@
-<style>
-  .subscribe-button {
+
+.subscribe-button {
     background-color: red;
     color: white;
     border: none;
@@ -11,17 +11,14 @@
     cursor: pointer;
     margin-right: 10px;
     transition: opacity 0.1s;
-  }
-  .subscribe-button:hover{
+}
+.subscribe-button:hover{
     opacity: 0.8;
-
-  }
-  .subscribe-button:active{
+}
+.subscribe-button:active{
     opacity: 0.5;
-  }
-</style>
-<style>
-  .join-button {
+}
+.join-button {
     background-color: white;
     color: rgb(10, 79, 198);
     padding-top: 9px;
@@ -35,17 +32,15 @@
     cursor: pointer;
     margin-right: 10px;
     transition: background-color 0.1s, color 0.1s;
-  }
-  .join-button:hover{
+}
+.join-button:hover{
     background-color:rgb(10, 79, 198) ;
     color: white;
-  }
-  .join-button:active{
+}
+.join-button:active{
     opacity: 0.6;
-  }
-</style>
-<style>
-  .tweet-button {
+}
+.tweet-button {
     background-color: rgb(62, 159, 232);
     color: white;
     font-weight: bold;
@@ -59,17 +54,8 @@
     cursor: pointer;
     margin-right: 10px;
     transition: box-shadow 0.15s;
-  }
-  .tweet-button:hover{
+}
+.tweet-button:hover{
     box-shadow: 5px 5px 10px rgba(0,0,0,0.2);
-  }
-</style>
-<button class= "subscribe-button">
-  SUBSCRIBE
-</button>
-<button class = "join-button">
-  JOIN
-</button>
-<button class = "tweet-button">
-  Tweet
-</button>
+}
+
